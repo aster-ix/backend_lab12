@@ -1,0 +1,6 @@
+@backend_lab12_HostAddress = http://localhost:5062
+
+GET {{backend_lab12_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
